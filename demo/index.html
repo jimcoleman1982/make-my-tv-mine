@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="only light">
+  <meta name="theme-color" content="#f5f4ed">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; connect-src 'none'">
+  <title>Make My TV Mine | Interactive demo</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="demo.js" defer></script>
+</head>
+<body>
+  <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="mountain" viewBox="0 0 24 24"><path d="M2 19 10 5l4.8 8.4 2.4-4.1L23 19H2zm5-9 3 2 2.7-2M11.5 19l3.3-5.6"/></symbol>
+    <symbol id="home" viewBox="0 0 24 24"><path d="M3 10 12 3l9 7v10H14v-7h-4v7H3z"/></symbol>
+    <symbol id="back" viewBox="0 0 24 24"><path d="M8.5 3 2 9l6.5 6M3 9h12a6 6 0 0 1 0 12h-3"/></symbol>
+    <symbol id="power" viewBox="0 0 24 24"><path d="M12 2v10M6.2 5.7a9 9 0 1 0 11.6 0"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="m5 15.5 7-7 7 7"/></symbol>
+    <symbol id="grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.6"/><rect x="14" y="3" width="7" height="7" rx="1.6"/><rect x="3" y="14" width="7" height="7" rx="1.6"/><rect x="14" y="14" width="7" height="7" rx="1.6"/></symbol>
+    <symbol id="photos" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="3"/><circle cx="8" cy="9" r="1.6"/><path d="m3 18 5-5 3 3 5-6 6 7"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="m7 4 13 8-13 8z"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14M16 5v14"/></symbol>
+  </svg>
+  <main>
+    <header><h1><svg><use href="#mountain"/></svg>Make My TV Mine</h1><span>Interactive simulation</span></header>
+    <div class="stage">
+      <div class="set">
+        <div class="feet" aria-hidden="true"></div>
+        <section id="tv" aria-label="Simulated television">
+          <div id="view"></div>
+        </section>
+      </div>
+      <section class="phone" aria-label="Simulated phone remote">
+        <div class="bar"><strong>Remote</strong><button data-key="power" aria-label="Turn TV off"><svg><use href="#power"/></svg></button></div>
+        <div class="pair">
+          <button data-key="back" aria-label="Back"><svg><use href="#back"/></svg></button>
+          <button data-key="home" aria-label="Home"><svg><use href="#home"/></svg></button>
+        </div>
+        <div class="dial">
+          <button class="north" data-key="up" aria-label="Up"><svg><use href="#arrow"/></svg></button>
+          <button class="east" data-key="right" aria-label="Right"><svg><use href="#arrow"/></svg></button>
+          <button class="south" data-key="down" aria-label="Down"><svg><use href="#arrow"/></svg></button>
+          <button class="west" data-key="left" aria-label="Left"><svg><use href="#arrow"/></svg></button>
+          <button class="ok" data-key="ok">OK</button>
+        </div>
+        <button data-key="photos"><svg><use href="#photos"/></svg>Memories</button>
+        <button data-key="apps"><svg><use href="#grid"/></svg>All apps</button>
+      </section>
+    </div>
+    <footer><p id="hint"></p><p class="keys">Keyboard <kbd>← ↑ ↓ →</kbd> <kbd>Enter</kbd> <kbd>Esc</kbd></p></footer>
+    <div class="sr" role="status" id="status"></div>
+    <noscript>Enable JavaScript to use this simulation.</noscript>
+    <section id="setup" aria-label="Set up on a TV">
+      <div><strong>Want this on your TV?</strong>
+      <p>The starter includes five favorites and local photos. The phone remote is a simulation.</p></div>
+      <div class="actions"><a href="https://github.com/jimcoleman1982/make-my-tv-mine#let-your-ai-agent-set-it-up">Setup guide</a>
+      <button id="copy" type="button">Copy AI prompt</button></div>
+      <pre id="prompt" hidden>Help me set up Make My TV Mine on my TV.
+https://github.com/jimcoleman1982/make-my-tv-mine
+
+Read README.md, AGENTS.md and SETUP.md first. Check compatibility,
+then walk me through pairing. Show me the target TV and the plan.
+Wait for my OK before installing. Keep my Home button unchanged.
+Help me pick five favorite apps and show me how to undo it.</pre>
+      <span class="sr" role="status" id="copy-status"></span>
+    </section>
+  </main>
+</body>
+</html>

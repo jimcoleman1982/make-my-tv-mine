@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="160dp" android:height="90dp"
+    android:viewportWidth="160" android:viewportHeight="90">
+    <path android:fillColor="#11283d" android:pathData="M0,0H160V90H0Z" />
+    <path android:fillColor="#225065" android:pathData="M0,62L20,71L40,48L66,75L96,64L114,70L148,54L160,59V90H0Z" />
+    <path android:fillColor="#091726" android:pathData="M0,78L27,65L58,80L86,68L122,81L160,64V90H0Z" />
+    <!-- Custom single-stroke lettering -->
+    <group android:translateX="17" android:translateY="14">
+        <path android:strokeColor="#ffffff" android:strokeWidth="2.6"
+            android:strokeLineJoin="round" android:strokeLineCap="round"
+            android:pathData="M0,14V0L6,9L12,0V14 M17,14L22,0L27,14 M19,9H25 M32,0V14 M41,0L32,8L41,14 M55,0H46V14H55 M46,7H53 M66,14V0L72,9L78,0V14 M83,0L88,7L93,0 M88,7V14 M103,0H113 M108,0V14 M117,0L122,14L127,0" />
+        <path android:strokeColor="#aae9d6" android:strokeWidth="4.2"
+            android:strokeLineJoin="round" android:strokeLineCap="round"
+            android:pathData="M20,50V25L31,41L42,25V50 M51,25V50 M61,50V25L79,50V25 M105,25H89V50H105 M89,37H101" />
+    </group>
+</vector>
