@@ -4,6 +4,8 @@
 
 [Try the interactive demo](https://jimcoleman1982.github.io/make-my-tv-mine/) · [Give this to your AI agent](#let-your-ai-agent-set-it-up) · [Set it up yourself](SETUP.md)
 
+**Here for the TV privacy follow-up?** [Check Anoki with your TV remote](https://jimcoleman1982.github.io/make-my-tv-mine/privacy/). You can check the setting and opt out without installing this app. There's also an [optional local checker](PRIVACY.md) for people already using ADB.
+
 [![Simulated TV with five favorites, All apps and a phone remote. Click to try it.](demo/preview.png)](https://jimcoleman1982.github.io/make-my-tv-mine/)
 
 Tap **Memories** in the demo, then try **Edit favorites**. The TV, remote and pictures are simulated. You can try everything in the browser without connecting to a TV.
