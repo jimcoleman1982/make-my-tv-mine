@@ -97,3 +97,6 @@ kbd{background:#fffff899;border:1px solid #acc3b9;border-bottom-width:2px;paddin
 #copy{color:#073f38;background:#a6e4cf;border:1px solid #629989;padding:.75em 1em;border-radius:.85em}
 #prompt{background:#fffdf5;padding:1em;border-radius:.75em;border:1px solid #c0ccc3;white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.5;font-size:1rem;flex-basis:100%;margin:0}
 @media(max-width:380px){.actions{font-size:14px;gap:.6em}}
+
+.privacy-link{border-top:1px solid #98afa9;margin-top:.8rem;padding:1.1rem 0;font-size:1rem;line-height:1.5;color:#34504d}
+.privacy-link a{color:#16574c;font-weight:650;text-underline-offset:3px}
